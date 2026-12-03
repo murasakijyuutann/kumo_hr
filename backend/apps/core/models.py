@@ -16,7 +16,7 @@ class SoftDeleteModel(models.Model):
     deleted_at = models.DateField(null=True, blank=True, db_index=True)
 
     objects = ActiveManager()
-    all_objects = models.Manager()
+    all_objects = models.Manager()  # noqa: DJ012
 
     class Meta:
         abstract = True

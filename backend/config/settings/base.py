@@ -127,8 +127,16 @@ LOGGING = {
         "database": {"level": "ERROR", "class": "apps.core.logging.DatabaseErrorHandler"},
     },
     "loggers": {
-        "django.request": {"handlers": ["console", "database"], "level": "ERROR", "propagate": False},
-        "apps": {"handlers": ["console", "database"], "level": "INFO", "propagate": False},
+        "django.request": {
+            "handlers": ["console", "database"],
+            "level": "ERROR",
+            "propagate": False,
+        },
+        "apps": {
+            "handlers": ["console", "database"],
+            "level": "INFO",
+            "propagate": False,
+        },
     },
     "root": {"handlers": ["console"], "level": "WARNING"},
 }
