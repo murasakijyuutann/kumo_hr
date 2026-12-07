@@ -1,4 +1,4 @@
-.PHONY: up down logs migrate test reset-db
+.PHONY: up down logs migrate test reset-db types
 up:
 		docker compose up -d --build
 
@@ -18,3 +18,6 @@ test:
 reset-db:
 		docker compose down -v
 		$(MAKE) up
+
+types:
+		docker compose exec frontend npx openapi-typescript http://backend:8000/api/schema/ -o src/types/api.d.ts

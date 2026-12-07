@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "people": "People",
+    "timeTracking": "Time tracking",
+    "timeOff": "Time off",
+    "travel": "Travel expenses",
+    "reports": "Reports",
+    "payslips": "Payslips",
+    "settings": "Company settings",
+    "help": "Help"
+  },
+  "topBar": {
+    "searchPeople": "Search people",
+    "notifications": "Notifications"
+  },
+  "userMenu": {
+    "placeholderName": "Hana Mori",
+    "placeholderRole": "HR Admin · Naniwa Systems",
+    "language": "Language",
+    "languages": { "en": "English", "ja": "日本語" }
+  },
+  "dashboard": {
+    "title": "Dashboard"
+  },
+  "enums": {
+    "gender": { "1": "Male", "2": "Female" },
+    "employmentType": { "1": "Full-time", "2": "Contract", "3": "Part-time" },
+    "languageLevel": { "1": "Advanced", "2": "Intermediate", "3": "Basic" }
+  }
+}
