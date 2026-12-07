@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Noto_Sans_JP, Source_Sans_3 } from "next/font/google";
+import { NextIntlClientProvider } from "next-intl";
+import { getLocale } from "next-intl/server";
 
 import { Providers } from "./providers";
 import "./globals.css";
@@ -21,11 +23,15 @@ export const metadata: Metadata = {
   description: "HR and attendance for Naniwa Systems",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const locale = await getLocale();
+
   return (
-    <html lang="en" className={`${sourceSans.variable} ${notoSansJp.variable}`}>
+    <html lang={locale} className={`${sourceSans.variable} ${notoSansJp.variable}`}>
       <body className="bg-background font-sans text-foreground antialiased">
-        <Providers>{children}</Providers>
+        <NextIntlClientProvider>
+          <Providers>{children}</Providers>
+        </NextIntlClientProvider>
       </body>
     </html>
   );
